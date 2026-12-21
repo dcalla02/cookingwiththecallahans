@@ -7,6 +7,7 @@ import path from 'node:path';
 const ROOT = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
 const OUT = path.join(ROOT, '_site');
 const SITE = 'Cooking with the Callahans';
+const V = Date.now().toString(36);  // cache-buster: each build gets fresh CSS/icon URLs
 const CATEGORY_ORDER = ['Appetizers', 'Breakfast', 'Breads & Muffins', 'Soups', 'Salads & Sides',
   'Pasta', 'Meat & Poultry', 'Fish', 'Stews & One-Pot Meals', 'Sauces & Dressings', 'Cookies & Desserts', 'Drinks'];
 
@@ -41,10 +42,10 @@ function page({ title, body, depth = 0, bodyClass = '' }) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(title ? `${title} – ${SITE}` : SITE)}</title>
-<link rel="icon" href="${up}favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="${up}style.css">
+<link rel="icon" href="${up}favicon.svg?v=${V}" type="image/svg+xml">
+<link rel="stylesheet" href="${up}style.css?v=${V}">
 </head><body class="${bodyClass}">
-<header class="site"><a class="brand" href="${up}"><img src="${up}favicon.svg" alt="" width="34" height="34">${SITE}</a>
+<header class="site"><a class="brand" href="${up}"><img src="${up}favicon.svg?v=${V}" alt="" width="34" height="34">${SITE}</a>
 <nav><a href="${up}">Recipes</a><a href="${up}tips/">Tips</a></nav></header>
 <main>${body}</main>
 <footer class="site">Made with love (and the occasional smoke alarm).</footer>
