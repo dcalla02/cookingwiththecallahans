@@ -1,0 +1,66 @@
+# Editing form for Pages CMS (https://app.pagescms.org)
+media:
+  input: media
+  output: /media
+content:
+  - name: recipes
+    label: Recipes
+    type: collection
+    path: content/recipes
+    format: json
+    filename: "{primary}.json"
+    view:
+      fields: [title, categories]
+      sort: [title]
+      default:
+        sort: title
+        order: asc
+    fields:
+      - name: title
+        label: Recipe name
+        type: string
+        required: true
+      - name: categories
+        label: Category
+        type: select
+        options:
+          multiple: true
+          values: [Appetizers, Breakfast, "Breads & Muffins", Soups, "Salads & Sides", Pasta, "Meat & Poultry", Fish, "Stews & One-Pot Meals", "Sauces & Dressings", "Cookies & Desserts", Drinks]
+      - name: ingredients
+        label: Ingredients
+        description: "One per line. End a line with a colon to start a section, like  Dressing:"
+        type: text
+      - name: directions
+        label: Directions
+        description: One step per line.
+        type: text
+      - name: notes
+        label: Notes
+        type: text
+      - name: source
+        label: Where it came from (optional)
+        type: string
+      - name: photo
+        label: Photo
+        type: image
+  - name: tips
+    label: Tips page
+    type: file
+    path: content/tips.json
+    format: json
+    fields:
+      - name: title
+        label: Page title
+        type: string
+      - name: sections
+        label: Sections
+        type: object
+        list: true
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: Text
+            description: "Start a line with - for a bullet. **bold** for bold."
+            type: text

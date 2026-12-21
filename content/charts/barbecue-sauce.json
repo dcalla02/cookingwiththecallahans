@@ -1,0 +1,17 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "sauté 5 min, medium heat",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "reduce heat to low, add, stir, simmer 20 min",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    }
+  ]
+}
