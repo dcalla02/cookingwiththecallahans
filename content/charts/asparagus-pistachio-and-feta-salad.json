@@ -1,0 +1,23 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "combine (dressing)",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "combine in bowl",
+      "from": 4,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "toss, serve",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    }
+  ]
+}

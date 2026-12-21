@@ -1,0 +1,55 @@
+{
+  "before": [
+    "Preheat oven to 425°F",
+    "Spray a baking sheet"
+  ],
+  "rows": 8,
+  "order": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "text": "beat in shallow dish",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "combine in dish",
+      "from": 2,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "dip",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "coat all sides",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "bake 425°F 10–12 min",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "serve with",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    }
+  ]
+}

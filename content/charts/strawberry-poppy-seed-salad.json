@@ -1,0 +1,23 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 3,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add dressing to taste",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    }
+  ]
+}

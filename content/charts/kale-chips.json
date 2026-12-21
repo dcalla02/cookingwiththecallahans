@@ -1,0 +1,29 @@
+{
+  "rows": 3,
+  "steps": [
+    {
+      "text": "rip into small pieces",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "on baking sheet, sprinkle, mix",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "bake 375°F 15–18 min",
+      "from": 0,
+      "to": 1,
+      "col": 3
+    },
+    {
+      "text": "add to taste",
+      "from": 0,
+      "to": 2,
+      "col": 4
+    }
+  ]
+}

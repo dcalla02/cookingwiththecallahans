@@ -1,0 +1,52 @@
+{
+  "rows": 9,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    5,
+    6
+  ],
+  "steps": [
+    {
+      "text": "bake shell 10 min",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "melt, stir in to paste",
+      "from": 1,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "off heat, add; stir on heat until boiling, thick",
+      "from": 1,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add, stir 1–2 min",
+      "from": 1,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "off stove, add",
+      "from": 1,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "fill shell, bake 375°F 30 min",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    }
+  ]
+}

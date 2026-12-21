@@ -1,0 +1,67 @@
+{
+  "rows": 12,
+  "order": [
+    0,
+    1,
+    4,
+    11,
+    10,
+    3,
+    2,
+    9,
+    5,
+    7,
+    8,
+    6
+  ],
+  "steps": [
+    {
+      "text": "pat with paprika, season",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "brown both sides in oil",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "into casserole, scatter on top",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "sauté until soft, add spinach",
+      "from": 6,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "sprinkle on, mix in",
+      "from": 6,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "add, cook a few min",
+      "from": 6,
+      "to": 11,
+      "col": 3
+    },
+    {
+      "text": "pour over chicken",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "bake 375°F 30–40 min",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    }
+  ]
+}

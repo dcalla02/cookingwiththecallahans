@@ -1,0 +1,75 @@
+{
+  "rows": 14,
+  "order": [
+    4,
+    5,
+    6,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    0,
+    1,
+    13
+  ],
+  "steps": [
+    {
+      "text": "sauté",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "chop well",
+      "from": 3,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "spray pie plate, fill as crust",
+      "from": 11,
+      "to": 12,
+      "col": 1
+    },
+    {
+      "text": "add, cook a little",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, cook down",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "off heat, add",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "cool a little, add, mix",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    },
+    {
+      "text": "add to crust",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    },
+    {
+      "text": "sprinkle on, foil, bake 375°F 30–40 min (uncover last 5)",
+      "from": 0,
+      "to": 13,
+      "col": 7
+    }
+  ]
+}

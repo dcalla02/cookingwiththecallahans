@@ -1,0 +1,67 @@
+{
+  "rows": 12,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    5
+  ],
+  "steps": [
+    {
+      "text": "heat to lukewarm",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "beat",
+      "from": 3,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "add, let bubble",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, mix well",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "add until not sticky, knead 5–7 min",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "rise until doubled",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    },
+    {
+      "text": "punch down, knead 10 min, shape 2 loaves",
+      "from": 0,
+      "to": 11,
+      "col": 6
+    },
+    {
+      "text": "bake 400°F 50–60 min",
+      "from": 0,
+      "to": 11,
+      "col": 7
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "combine, crush noodles in",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "stir to dissolve",
+      "from": 5,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "pour over, mix",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "fridge 2–3 hours",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Line a baking sheet with parchment"
+  ],
+  "rows": 10,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    6
+  ],
+  "steps": [
+    {
+      "text": "combine",
+      "from": 0,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "stir in until sticky",
+      "from": 0,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "roll ⅛ in thin between parchment, score",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "bake 25 min, flip, 20–30 min more",
+      "from": 0,
+      "to": 9,
+      "col": 4
+    },
+    {
+      "text": "cool, break up",
+      "from": 0,
+      "to": 9,
+      "col": 5
+    }
+  ]
+}

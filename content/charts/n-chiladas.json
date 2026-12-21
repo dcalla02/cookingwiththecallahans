@@ -1,0 +1,79 @@
+{
+  "rows": 18,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    9,
+    8,
+    7
+  ],
+  "steps": [
+    {
+      "text": "combine, mix",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 7,
+      "to": 13,
+      "col": 1
+    },
+    {
+      "text": "2 TBL in bottom of dish",
+      "from": 15,
+      "to": 15,
+      "col": 1
+    },
+    {
+      "text": "add, mix",
+      "from": 0,
+      "to": 13,
+      "col": 2
+    },
+    {
+      "text": "fill & roll 8",
+      "from": 0,
+      "to": 14,
+      "col": 3
+    },
+    {
+      "text": "lay in dish, pour rest on top",
+      "from": 0,
+      "to": 15,
+      "col": 4
+    },
+    {
+      "text": "3 slices on each",
+      "from": 0,
+      "to": 16,
+      "col": 5
+    },
+    {
+      "text": "spread on top",
+      "from": 0,
+      "to": 17,
+      "col": 6
+    },
+    {
+      "text": "bake covered 350°F 45 min, uncovered 10–15 min",
+      "from": 0,
+      "to": 17,
+      "col": 7
+    }
+  ]
+}

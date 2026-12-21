@@ -1,0 +1,48 @@
+{
+  "rows": 11,
+  "order": [
+    2,
+    3,
+    1,
+    4,
+    5,
+    6,
+    0,
+    7,
+    8,
+    9,
+    10
+  ],
+  "steps": [
+    {
+      "text": "sauté till soft",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, stir 1 min",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, cook till soft",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "add just till cooked",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "add, stir till mixed & warm",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "before": [
+    "Preheat oven to 450°F with baking stone"
+  ],
+  "rows": 4,
+  "steps": [
+    {
+      "text": "stir together",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "rise 2 hr",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "fridge overnight",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "cut piece, rest 40–90 min",
+      "from": 0,
+      "to": 3,
+      "col": 4
+    },
+    {
+      "text": "slash, bake 450°F 35 min",
+      "from": 0,
+      "to": 3,
+      "col": 5
+    }
+  ]
+}

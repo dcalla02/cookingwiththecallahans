@@ -1,0 +1,39 @@
+{
+  "rows": 8,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    5,
+    0
+  ],
+  "steps": [
+    {
+      "text": "whisk",
+      "from": 0,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "toast in dry pan 2–3 min",
+      "from": 6,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "add (before or after)",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "toss 30 min before serving",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    }
+  ]
+}

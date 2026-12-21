@@ -1,0 +1,47 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "slice",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 3,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "layer potatoes, then squash",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "sprinkle half on",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "sprinkle half on, repeat",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "cover, bake 350°F 40 min",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "uncover, brown ~10 min",
+      "from": 0,
+      "to": 7,
+      "col": 6
+    }
+  ]
+}

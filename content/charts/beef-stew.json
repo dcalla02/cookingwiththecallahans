@@ -1,0 +1,39 @@
+{
+  "rows": 8,
+  "order": [
+    2,
+    3,
+    0,
+    1,
+    4,
+    5,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "text": "sauté in olive oil",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, brown with 2–3 T flour",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, just to cover",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "boil, cook 1+ hour",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

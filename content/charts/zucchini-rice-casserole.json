@@ -1,0 +1,47 @@
+{
+  "before": [
+    "Spray baking dish with olive oil spray"
+  ],
+  "rows": 7,
+  "order": [
+    1,
+    5,
+    0,
+    2,
+    4,
+    3,
+    6
+  ],
+  "steps": [
+    {
+      "text": "sauté till tender",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, cook ~1 min",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "mix in bowl (save 2 TBL parm)",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "cover, bake 325°F 1 hr",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "uncover, top with oil & rest of parm, bake 10 min",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    }
+  ]
+}

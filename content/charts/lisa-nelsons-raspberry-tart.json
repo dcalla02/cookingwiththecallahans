@@ -1,0 +1,59 @@
+{
+  "rows": 12,
+  "steps": [
+    {
+      "text": "grind",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine in mixer",
+      "from": 3,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "stir to liquid",
+      "from": 11,
+      "to": 11,
+      "col": 1
+    },
+    {
+      "text": "add, press in tart pan",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add",
+      "from": 3,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "bake 375°F 8 min, cool",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "spread on crust, chill 4 hr",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "arrange on top",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    },
+    {
+      "text": "drip on top",
+      "from": 0,
+      "to": 11,
+      "col": 6
+    }
+  ]
+}

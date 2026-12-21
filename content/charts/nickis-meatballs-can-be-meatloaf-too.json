@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Line baking pan with foil, spray with olive oil"
+  ],
+  "rows": 10,
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "form balls, bake 30–35 min",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "add to heated sauce",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "serve with",
+      "from": 0,
+      "to": 9,
+      "col": 4
+    }
+  ]
+}

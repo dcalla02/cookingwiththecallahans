@@ -1,0 +1,23 @@
+{
+  "rows": 7,
+  "steps": [
+    {
+      "text": "slice, grate, combine",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 3,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "pour over gradually, salt & pepper",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    }
+  ]
+}

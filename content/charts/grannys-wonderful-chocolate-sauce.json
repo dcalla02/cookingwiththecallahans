@@ -1,0 +1,29 @@
+{
+  "rows": 5,
+  "steps": [
+    {
+      "text": "sift, mix well",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add in pot, stir until sugar melts",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "boil EXACTLY 1 min",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "off heat, add; cool",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    }
+  ]
+}

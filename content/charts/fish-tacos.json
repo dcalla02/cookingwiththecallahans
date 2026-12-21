@@ -1,0 +1,35 @@
+{
+  "rows": 15,
+  "steps": [
+    {
+      "text": "season, grill until done",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 3,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "mash",
+      "from": 7,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add, mix well",
+      "from": 7,
+      "to": 12,
+      "col": 2
+    },
+    {
+      "text": "serve in tortillas",
+      "from": 0,
+      "to": 14,
+      "col": 3
+    }
+  ]
+}

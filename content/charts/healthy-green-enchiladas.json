@@ -1,0 +1,70 @@
+{
+  "rows": 15,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12,
+    13,
+    7,
+    8,
+    14
+  ],
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "¼ in bottom of dish",
+      "from": 13,
+      "to": 13,
+      "col": 1
+    },
+    {
+      "text": "add, mix well",
+      "from": 0,
+      "to": 11,
+      "col": 2
+    },
+    {
+      "text": "roll ⅛ in each",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "lay in dish, pour rest on top",
+      "from": 0,
+      "to": 13,
+      "col": 4
+    },
+    {
+      "text": "sprinkle on",
+      "from": 0,
+      "to": 14,
+      "col": 5
+    },
+    {
+      "text": "bake covered 350°F 30 min",
+      "from": 0,
+      "to": 14,
+      "col": 6
+    },
+    {
+      "text": "uncover, bake until melty",
+      "from": 0,
+      "to": 14,
+      "col": 7
+    }
+  ]
+}

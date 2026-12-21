@@ -1,0 +1,47 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 7,
+  "order": [
+    1,
+    5,
+    2,
+    3,
+    0,
+    4,
+    6
+  ],
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "add, stir until blended",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "roll balls, press thumb in",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "bake 350°F 20 min",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "re-indent, spoon in",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    }
+  ]
+}

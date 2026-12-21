@@ -1,0 +1,56 @@
+{
+  "rows": 13,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    12,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "steps": [
+    {
+      "text": "cook until soft ~3 min",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "add, stir 2 min",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add, boil 5 min",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "stir in, med/low 5 min",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "heat off, stir in",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    },
+    {
+      "text": "add, serve over rice",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    }
+  ]
+}

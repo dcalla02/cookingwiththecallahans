@@ -1,0 +1,50 @@
+{
+  "before": [
+    "Preheat oven to 425°F"
+  ],
+  "rows": 12,
+  "steps": [
+    {
+      "text": "soak 20–25 min",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 2,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 7,
+      "to": 10,
+      "col": 1
+    },
+    {
+      "text": "pour wet into dry, stir",
+      "from": 2,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "add oatmeal mixture",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "add, fold gently",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "bake 425°F 5 min, then 350°F 16–17 min",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    }
+  ]
+}

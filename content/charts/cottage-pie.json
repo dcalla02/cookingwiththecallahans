@@ -1,0 +1,69 @@
+{
+  "rows": 8,
+  "order": [
+    1,
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    4
+  ],
+  "steps": [
+    {
+      "text": "sauté until soft",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, cook",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "add 1 T, s&p; drain; put in deep dish",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "boil until soft, drain",
+      "from": 3,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "mash",
+      "from": 3,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add for consistency",
+      "from": 3,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "add",
+      "from": 3,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "layer on top",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "bake ~30 min until heated",
+      "from": 0,
+      "to": 7,
+      "col": 6
+    }
+  ]
+}

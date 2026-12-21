@@ -1,0 +1,29 @@
+{
+  "rows": 11,
+  "steps": [
+    {
+      "text": "pound to ½ in (or cube)",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "process until smooth",
+      "from": 1,
+      "to": 10,
+      "col": 1
+    },
+    {
+      "text": "pour over, marinate 3 hrs–overnight",
+      "from": 0,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "grill",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    }
+  ]
+}

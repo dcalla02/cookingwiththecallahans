@@ -1,0 +1,63 @@
+{
+  "before": [
+    "Preheat oven to 300°F",
+    "Line 8-inch square pan with foil or parchment"
+  ],
+  "rows": 16,
+  "steps": [
+    {
+      "text": "stir",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 5,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "whisk",
+      "from": 10,
+      "to": 13,
+      "col": 1
+    },
+    {
+      "text": "add flour, press in pan, bake 15 min",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "cut in butter to coarse crumbs",
+      "from": 10,
+      "to": 14,
+      "col": 2
+    },
+    {
+      "text": "layer on warm crust",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "sprinkle on, bake 350°F 30–35 min",
+      "from": 0,
+      "to": 14,
+      "col": 4
+    },
+    {
+      "text": "cool 20 min, chill 2 hr, cut",
+      "from": 0,
+      "to": 14,
+      "col": 5
+    },
+    {
+      "text": "drizzle on top",
+      "from": 0,
+      "to": 15,
+      "col": 6
+    }
+  ]
+}

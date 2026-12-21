@@ -1,0 +1,70 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Grease a baking dish"
+  ],
+  "rows": 11,
+  "order": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    3,
+    7,
+    10,
+    4,
+    9,
+    8
+  ],
+  "steps": [
+    {
+      "text": "cook, break up",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "arrange in dish",
+      "from": 3,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "whisk",
+      "from": 5,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "add, cook until tender",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "1 c cheese, then sausage on tots",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "pour eggs over, rest of cheese",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "bake 350°F 50–55 min, stand 10",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    },
+    {
+      "text": "top with",
+      "from": 0,
+      "to": 10,
+      "col": 6
+    }
+  ]
+}

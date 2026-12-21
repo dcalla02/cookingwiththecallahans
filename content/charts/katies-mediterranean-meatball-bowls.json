@@ -1,0 +1,75 @@
+{
+  "before": [
+    "Preheat oven to 400°F",
+    "Grease a pan"
+  ],
+  "rows": 22,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    21,
+    20
+  ],
+  "steps": [
+    {
+      "text": "shred, squeeze dry",
+      "from": 2,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix, shape balls",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "bake 10 min, turn, 10–15 min",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "mix, chill",
+      "from": 8,
+      "to": 13,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 14,
+      "to": 19,
+      "col": 1
+    },
+    {
+      "text": "add to taste, chill",
+      "from": 14,
+      "to": 21,
+      "col": 2
+    },
+    {
+      "text": "serve together",
+      "from": 0,
+      "to": 21,
+      "col": 4
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, rest 30 min",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "mix in",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "stir in 2 c, knead in rest",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "rise until doubled",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "shape loaves, rise 1\" above pans",
+      "from": 0,
+      "to": 7,
+      "col": 6
+    },
+    {
+      "text": "bake 350°F 25–30 min",
+      "from": 0,
+      "to": 7,
+      "col": 7
+    },
+    {
+      "text": "brush tops",
+      "from": 0,
+      "to": 8,
+      "col": 8
+    }
+  ]
+}

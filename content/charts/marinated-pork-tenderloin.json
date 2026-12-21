@@ -1,0 +1,44 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 10,
+  "steps": [
+    {
+      "text": "whisk (⅔ cup broth)",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "marinate 2+ hrs; room temp 1 hr",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "pat dry (keep marinade), brown in oil 3 min",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "roast 350°F to 155°F, 12–15 min; rest 10 min",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "boil marinade to ⅓ cup, add rest of broth, thicken",
+      "from": 0,
+      "to": 9,
+      "col": 5
+    },
+    {
+      "text": "slice, serve with sauce",
+      "from": 0,
+      "to": 9,
+      "col": 6
+    }
+  ]
+}

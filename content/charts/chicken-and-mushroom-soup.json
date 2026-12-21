@@ -1,0 +1,56 @@
+{
+  "rows": 13,
+  "order": [
+    4,
+    3,
+    5,
+    2,
+    11,
+    6,
+    7,
+    8,
+    0,
+    1,
+    9,
+    10,
+    12
+  ],
+  "steps": [
+    {
+      "text": "sauté in oil until soft",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, cook until golden",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "add, sauté 1–2 min",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "add, simmer 5 min (purée if desired)",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "add, cook 5 min",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    },
+    {
+      "text": "season",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Spray a glass baking dish"
+  ],
+  "rows": 5,
+  "steps": [
+    {
+      "text": "slice thin",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "layer some, add half of each",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "repeat, cover in foil",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "bake 375°F 35–40 min",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    }
+  ]
+}

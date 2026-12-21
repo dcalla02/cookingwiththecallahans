@@ -1,0 +1,56 @@
+{
+  "rows": 13,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    6,
+    12,
+    7,
+    9,
+    11,
+    10
+  ],
+  "steps": [
+    {
+      "text": "sauté",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "add, boil, simmer until potatoes soft",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "add, cook until broccoli soft",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 12,
+      "col": 5
+    },
+    {
+      "text": "blend smooth",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    }
+  ]
+}

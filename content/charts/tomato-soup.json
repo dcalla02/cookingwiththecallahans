@@ -1,0 +1,44 @@
+{
+  "rows": 7,
+  "order": [
+    3,
+    4,
+    2,
+    6,
+    0,
+    1,
+    5
+  ],
+  "steps": [
+    {
+      "text": "sauté in olive oil",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, sauté a few min",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "optional: add, sauté",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "purée, add milk, simmer 15 min",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    }
+  ]
+}

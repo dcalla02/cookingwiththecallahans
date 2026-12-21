@@ -1,0 +1,67 @@
+{
+  "before": [
+    "Preheat oven to 300°F"
+  ],
+  "rows": 15,
+  "order": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    6,
+    7,
+    5,
+    8,
+    12,
+    13,
+    14,
+    9,
+    10,
+    11
+  ],
+  "steps": [
+    {
+      "text": "sear 5–6 min per side, remove",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sauté until soft",
+      "from": 2,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "add, stir 1 min",
+      "from": 2,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "deglaze",
+      "from": 2,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "add, bring to boil",
+      "from": 2,
+      "to": 11,
+      "col": 5
+    },
+    {
+      "text": "add meat back, lid on, oven 1.5 hr",
+      "from": 0,
+      "to": 11,
+      "col": 6
+    },
+    {
+      "text": "add, cook 2–2.5 hr",
+      "from": 0,
+      "to": 14,
+      "col": 7
+    }
+  ]
+}

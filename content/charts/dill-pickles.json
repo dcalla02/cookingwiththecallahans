@@ -1,0 +1,35 @@
+{
+  "rows": 6,
+  "steps": [
+    {
+      "text": "boil till salt dissolves",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "ice water, fridge ½ hr",
+      "from": 5,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "slice, put in jars with",
+      "from": 3,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "pour hot brine in, seal",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "cool quickly",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    }
+  ]
+}

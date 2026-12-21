@@ -1,0 +1,70 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 18,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    15
+  ],
+  "steps": [
+    {
+      "text": "spray tin, press 2 per cup",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "whisk",
+      "from": 2,
+      "to": 11,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 12,
+      "to": 16,
+      "col": 1
+    },
+    {
+      "text": "bake 350°F 10–13 min, cool",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "pour sauce over",
+      "from": 2,
+      "to": 16,
+      "col": 2
+    },
+    {
+      "text": "fill cups",
+      "from": 0,
+      "to": 16,
+      "col": 3
+    },
+    {
+      "text": "sprinkle on top",
+      "from": 0,
+      "to": 17,
+      "col": 4
+    }
+  ]
+}

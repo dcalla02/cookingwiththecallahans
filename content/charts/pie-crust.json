@@ -1,0 +1,29 @@
+{
+  "rows": 4,
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "cut in to crumbs",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add a bit at a time",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "roll out",
+      "from": 0,
+      "to": 3,
+      "col": 4
+    }
+  ]
+}

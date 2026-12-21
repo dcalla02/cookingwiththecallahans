@@ -1,0 +1,58 @@
+{
+  "rows": 9,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    0,
+    6,
+    5,
+    8,
+    7
+  ],
+  "steps": [
+    {
+      "text": "sauté until translucent",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, cook 1 min",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "add, cook",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "add, cook a little",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "add, stir",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "add, stir",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    },
+    {
+      "text": "simmer 30–60 min",
+      "from": 0,
+      "to": 8,
+      "col": 7
+    }
+  ]
+}

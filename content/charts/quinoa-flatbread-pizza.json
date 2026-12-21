@@ -1,0 +1,29 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "soak 15 min",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "blend",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "spread on tray, top",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "bake 350°F 20–25 min",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    }
+  ]
+}

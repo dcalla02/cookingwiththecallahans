@@ -1,0 +1,57 @@
+{
+  "before": [
+    "Preheat oven to 325°F",
+    "Grease and flour baking sheet"
+  ],
+  "rows": 11,
+  "steps": [
+    {
+      "text": "cream",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 5,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add one at a time",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "gradually add wet to dry",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "stir in, mix well",
+      "from": 0,
+      "to": 10,
+      "col": 4
+    },
+    {
+      "text": "chill 30 min, shape 2 logs",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    },
+    {
+      "text": "bake 30 min, cool 5, slice",
+      "from": 0,
+      "to": 10,
+      "col": 6
+    },
+    {
+      "text": "bake 15 min more",
+      "from": 0,
+      "to": 10,
+      "col": 7
+    }
+  ]
+}

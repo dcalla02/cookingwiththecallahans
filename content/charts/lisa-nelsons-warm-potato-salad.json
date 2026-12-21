@@ -1,0 +1,29 @@
+{
+  "rows": 5,
+  "steps": [
+    {
+      "text": "cube, roast 400°F 30–40 min",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "cool to room temp",
+      "from": 0,
+      "to": 0,
+      "col": 2
+    },
+    {
+      "text": "combine",
+      "from": 1,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add potatoes, serve",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rows": 14,
+  "steps": [
+    {
+      "text": "combine in deep dish",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 5,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 10,
+      "to": 13,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 5,
+      "to": 13,
+      "col": 2
+    },
+    {
+      "text": "pour over peaches",
+      "from": 0,
+      "to": 13,
+      "col": 3
+    },
+    {
+      "text": "bake 325°F 55 min",
+      "from": 0,
+      "to": 13,
+      "col": 4
+    }
+  ]
+}

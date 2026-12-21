@@ -1,0 +1,93 @@
+{
+  "before": [
+    "Preheat oven to 325°F",
+    "Grease an 8-inch square pan"
+  ],
+  "rows": 22,
+  "order": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    12,
+    13,
+    14,
+    15,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "stir together",
+      "from": 6,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "slice 1/2\", toss",
+      "from": 11,
+      "to": 14,
+      "col": 1
+    },
+    {
+      "text": "whisk until smooth",
+      "from": 15,
+      "to": 20,
+      "col": 1
+    },
+    {
+      "text": "add butter, then wet in batches; beat",
+      "from": 0,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "stir in flour",
+      "from": 15,
+      "to": 21,
+      "col": 2
+    },
+    {
+      "text": "reserve 1/2 c, rest into greased pan",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "break into 1/2–3/4\" crumbs",
+      "from": 15,
+      "to": 21,
+      "col": 3
+    },
+    {
+      "text": "spoon rhubarb over, dollop reserved batter",
+      "from": 0,
+      "to": 14,
+      "col": 4
+    },
+    {
+      "text": "sprinkle crumbs on, bake 45–55 min",
+      "from": 0,
+      "to": 21,
+      "col": 5
+    }
+  ]
+}

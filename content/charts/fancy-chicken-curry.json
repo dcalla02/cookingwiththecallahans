@@ -1,0 +1,80 @@
+{
+  "rows": 19,
+  "order": [
+    7,
+    0,
+    1,
+    2,
+    3,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    4,
+    6,
+    5,
+    17,
+    8,
+    18
+  ],
+  "steps": [
+    {
+      "text": "brown in oil, set aside",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sauté until tender",
+      "from": 2,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix spice blend",
+      "from": 5,
+      "to": 12,
+      "col": 1
+    },
+    {
+      "text": "add, stir",
+      "from": 2,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add, cook 1 min",
+      "from": 2,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "add, boil 10 min, blend",
+      "from": 2,
+      "to": 15,
+      "col": 4
+    },
+    {
+      "text": "add to taste, return to boil",
+      "from": 2,
+      "to": 16,
+      "col": 5
+    },
+    {
+      "text": "add, cover, cook 15 min",
+      "from": 0,
+      "to": 17,
+      "col": 6
+    },
+    {
+      "text": "serve over rice, garnish",
+      "from": 0,
+      "to": 18,
+      "col": 7
+    }
+  ]
+}

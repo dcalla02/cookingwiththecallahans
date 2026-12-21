@@ -106,6 +106,9 @@ def main(parsed, outdir):
 
     out = Path(outdir)
     out.mkdir(parents=True, exist_ok=True)
+    if any(out.glob('*.json')) and '--force' not in sys.argv:
+        sys.exit(f'{out} already has recipes (the live site may include ones added through the form). '
+                 'This one-time import would overwrite them; rerun with --force only if you are sure.')
     for old in out.glob('*.json'):
         old.unlink()
     for rec in merged:
@@ -127,4 +130,4 @@ def main(parsed, outdir):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1], sys.argv[2])
+    main(*[a for a in sys.argv[1:] if not a.startswith('--')])

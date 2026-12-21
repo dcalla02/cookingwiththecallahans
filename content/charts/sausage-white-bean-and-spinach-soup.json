@@ -1,0 +1,50 @@
+{
+  "rows": 13,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    6,
+    8,
+    10,
+    9,
+    12,
+    11
+  ],
+  "steps": [
+    {
+      "text": "brown sausage",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, sauté until translucent",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add, bring to boil",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "simmer 20 min",
+      "from": 0,
+      "to": 12,
+      "col": 5
+    }
+  ]
+}

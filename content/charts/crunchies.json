@@ -1,0 +1,29 @@
+{
+  "rows": 7,
+  "steps": [
+    {
+      "text": "melt over pot of water",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "bake 350°F 5 min, oven off 20–25 min",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "cut into squares while warm",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    }
+  ]
+}

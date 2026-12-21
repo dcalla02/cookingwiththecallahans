@@ -1,0 +1,45 @@
+{
+  "rows": 8,
+  "order": [
+    3,
+    4,
+    0,
+    5,
+    6,
+    1,
+    2,
+    7
+  ],
+  "steps": [
+    {
+      "text": "sauté",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, brown",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, sauté until softening",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "add, bring to boil",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "simmer on low until veggies soft",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    }
+  ]
+}

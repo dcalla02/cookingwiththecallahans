@@ -1,0 +1,59 @@
+{
+  "before": [
+    "Grease a 9x4x3\" loaf pan",
+    "Preheat oven to 375°F (20 min before baking)"
+  ],
+  "rows": 6,
+  "order": [
+    0,
+    5,
+    2,
+    3,
+    4,
+    1
+  ],
+  "steps": [
+    {
+      "text": "roll out 8x16\", 1/4\" thick",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 2,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "brush with",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "sprinkle over",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "scatter, roll up",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "into greased pan, rest 1 hr 40 min",
+      "from": 0,
+      "to": 5,
+      "col": 5
+    },
+    {
+      "text": "bake 375°F 35–40 min",
+      "from": 0,
+      "to": 5,
+      "col": 6
+    }
+  ]
+}

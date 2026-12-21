@@ -1,0 +1,54 @@
+{
+  "rows": 17,
+  "order": [
+    1,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    4,
+    0,
+    2,
+    3,
+    5,
+    11,
+    14,
+    15,
+    16
+  ],
+  "steps": [
+    {
+      "text": "sauté until soft",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, simmer 1–2 min",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 16,
+      "col": 4
+    },
+    {
+      "text": "bake 300°F 1½ hrs",
+      "from": 0,
+      "to": 16,
+      "col": 5
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "rows": 6,
+  "order": [
+    0,
+    4,
+    1,
+    2,
+    3,
+    5
+  ],
+  "steps": [
+    {
+      "text": "season",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "stir together",
+      "from": 2,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "coat, chill up to 8 hrs",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "grill",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "serve with",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "bake 350°F 10 min",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "beat",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "cook",
+      "from": 6,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add rest",
+      "from": 1,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "pour into shell",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "bake 45 min",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

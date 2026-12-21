@@ -1,0 +1,62 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 10,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    8,
+    4,
+    6,
+    5,
+    7,
+    9
+  ],
+  "steps": [
+    {
+      "text": "sprinkle on",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "brown both sides in hot oil, remove",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "sauté in same pan, deglaze",
+      "from": 3,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "add, cook down",
+      "from": 3,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "sprinkle on, mix in",
+      "from": 3,
+      "to": 5,
+      "col": 5
+    },
+    {
+      "text": "stir in, simmer 2–3 min, season",
+      "from": 3,
+      "to": 7,
+      "col": 6
+    },
+    {
+      "text": "layer in dish, cover, bake 350°F 30–40 min",
+      "from": 0,
+      "to": 9,
+      "col": 7
+    }
+  ]
+}

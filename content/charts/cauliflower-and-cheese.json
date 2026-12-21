@@ -1,0 +1,41 @@
+{
+  "rows": 5,
+  "steps": [
+    {
+      "text": "cook till tender, drain, cool well",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "melt, add to make paste",
+      "from": 1,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "off heat, add, stir; boil till thick",
+      "from": 1,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "off heat, add, stir",
+      "from": 1,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "pour over in baking dish",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "heat 375°F ~20 min till bubbly",
+      "from": 0,
+      "to": 4,
+      "col": 5
+    }
+  ]
+}

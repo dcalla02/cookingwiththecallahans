@@ -1,0 +1,39 @@
+{
+  "before": [
+    "Heat oven to 325°F"
+  ],
+  "rows": 5,
+  "order": [
+    0,
+    3,
+    1,
+    2,
+    4
+  ],
+  "steps": [
+    {
+      "text": "combine",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "whip whites to firm peaks",
+      "from": 3,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "fold whites in",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "scoop, bake 325°F 25–30 min",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    }
+  ]
+}

@@ -57,8 +57,13 @@ function chartHtml(r) {
   // If the ingredient count no longer matches `rows` (recipe was edited), the chart is skipped.
   const chart = r.chart;
   if (!chart?.steps?.length) return '';
-  const ings = lines(r.ingredients).filter(l => !(/:$/.test(l) && l.length < 50));
-  if (ings.length !== chart.rows) return '';
+  const all = lines(r.ingredients).filter(l => !(/:$/.test(l) && l.length < 50));
+  if (all.length !== chart.rows) return '';
+  // optional `order`: display order of ingredient indexes, so a step can span ingredients
+  // that aren't next to each other in the recipe text
+  const order = chart.order || all.map((_, i) => i);
+  if (order.length !== all.length || new Set(order).size !== all.length) return '';
+  const ings = order.map(i => all[i]);
   const cols = Math.max(...chart.steps.map(s => s.col));
   const grid = Array.from({ length: ings.length }, () => Array(cols + 1).fill(null));
   for (const s of chart.steps) {
@@ -89,13 +94,13 @@ function recipePage(r) {
   <h1>${esc(r.title)}</h1>
   ${r.photo ? `<img class="photo" src="../../${esc(r.photo.replace(/^\//, ''))}" alt="">` : ''}
   <button class="print" onclick="window.print()">Print</button>
-  ${chartHtml(r)}
   <div class="cols">
     <section class="ingredients"><h2>Ingredients</h2><ul>${ing}</ul></section>
     ${dirs.length ? `<section class="directions"><h2>Directions</h2><ol>${dirs.map(d => `<li>${inline(d)}</li>`).join('')}</ol></section>` : ''}
   </div>
   ${r.notes ? `<section class="notes"><h2>Notes</h2>${prose(r.notes)}</section>` : ''}
   ${r.source ? `<p class="source">Source: ${inline(r.source)}</p>` : ''}
+  ${chartHtml(r)}
 </article>`.replace(/<ul><\/ul>/g, '');
   return page({ title: r.title, body, depth: 2 });
 }

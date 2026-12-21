@@ -1,0 +1,56 @@
+{
+  "rows": 7,
+  "order": [
+    0,
+    4,
+    5,
+    1,
+    3,
+    6,
+    2
+  ],
+  "steps": [
+    {
+      "text": "cook, drain",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "sauté until soft",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, sauté",
+      "from": 1,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "slice, add, sauté",
+      "from": 1,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "add, let melt",
+      "from": 1,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "add until wilted",
+      "from": 1,
+      "to": 6,
+      "col": 5
+    },
+    {
+      "text": "add pasta, mix",
+      "from": 0,
+      "to": 6,
+      "col": 6
+    }
+  ]
+}

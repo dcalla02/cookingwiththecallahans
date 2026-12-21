@@ -1,0 +1,23 @@
+{
+  "rows": 10,
+  "steps": [
+    {
+      "text": "heat",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, cook 30 sec until fragrant",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add, cook until thick, 2 min",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    }
+  ]
+}

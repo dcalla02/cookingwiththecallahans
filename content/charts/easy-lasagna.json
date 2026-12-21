@@ -1,0 +1,38 @@
+{
+  "rows": 7,
+  "order": [
+    6,
+    3,
+    5,
+    4,
+    2,
+    0,
+    1
+  ],
+  "steps": [
+    {
+      "text": "thaw, squeeze dry",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "layer: sauce, noodles, cheese mix, sauce, mozzarella; repeat",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "bake 350°F covered 45 min, uncovered 15 min",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    }
+  ]
+}

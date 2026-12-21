@@ -1,0 +1,39 @@
+{
+  "before": [
+    "Heat oven to 350°F",
+    "Grease a 2-quart casserole dish"
+  ],
+  "rows": 12,
+  "steps": [
+    {
+      "text": "mix until smooth",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "stir to combine",
+      "from": 8,
+      "to": 11,
+      "col": 1
+    },
+    {
+      "text": "put in dish",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "sprinkle on top",
+      "from": 0,
+      "to": 11,
+      "col": 3
+    },
+    {
+      "text": "bake 35 min",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    }
+  ]
+}

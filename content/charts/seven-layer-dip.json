@@ -1,0 +1,23 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "spread in 13x9 pan, layer on top",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "serve with tortilla chips",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    }
+  ]
+}

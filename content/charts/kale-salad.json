@@ -1,0 +1,62 @@
+{
+  "rows": 7,
+  "order": [
+    0,
+    1,
+    3,
+    2,
+    5,
+    4,
+    6
+  ],
+  "steps": [
+    {
+      "text": "slice very thinly",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "rip up",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "squeeze over, toss",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "pour over",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "grate in, toss",
+      "from": 0,
+      "to": 5,
+      "col": 5
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 6,
+      "col": 6
+    },
+    {
+      "text": "fridge ~2 hours",
+      "from": 0,
+      "to": 6,
+      "col": 7
+    }
+  ]
+}

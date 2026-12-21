@@ -1,0 +1,43 @@
+{
+  "rows": 6,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    4
+  ],
+  "steps": [
+    {
+      "text": "cover in water, boil (package time less 1 hr)",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "drain, fresh water, back to boil",
+      "from": 0,
+      "to": 0,
+      "col": 2
+    },
+    {
+      "text": "add, boil 30 min",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "add, boil 30 min",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "drain, slice meat, serve",
+      "from": 0,
+      "to": 5,
+      "col": 5
+    }
+  ]
+}

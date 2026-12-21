@@ -1,0 +1,50 @@
+{
+  "rows": 7,
+  "order": [
+    2,
+    3,
+    4,
+    6,
+    5,
+    0,
+    1
+  ],
+  "steps": [
+    {
+      "text": "boil till clear",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "put in jars",
+      "from": 3,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "ice water 30 min",
+      "from": 5,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "slice lengthwise, add to jars",
+      "from": 3,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "pour in hot brine",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "cap, fridge 24 hrs",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    }
+  ]
+}

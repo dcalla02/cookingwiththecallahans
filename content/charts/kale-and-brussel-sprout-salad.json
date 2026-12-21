@@ -1,0 +1,50 @@
+{
+  "rows": 7,
+  "order": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    3,
+    6
+  ],
+  "steps": [
+    {
+      "text": "slice thinly",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "tear into small pieces",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add pistachios, lemon juice, oil",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "grate on top, toss",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "season, toss",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "fridge 1–2 hours",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    }
+  ]
+}

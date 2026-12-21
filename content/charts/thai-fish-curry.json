@@ -1,0 +1,50 @@
+{
+  "rows": 13,
+  "order": [
+    0,
+    1,
+    2,
+    5,
+    4,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "steps": [
+    {
+      "text": "cut, pat dry, rub with 1 T paste",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sauté until golden",
+      "from": 2,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "add remaining paste & rest, boil",
+      "from": 2,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "reduce to med-low, add fish, cook through",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "serve over rice, top",
+      "from": 0,
+      "to": 12,
+      "col": 4
+    }
+  ]
+}
