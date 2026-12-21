@@ -41,6 +41,7 @@ function page({ title, body, depth = 0, bodyClass = '' }) {
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>${esc(title ? `${title} – ${SITE}` : SITE)}</title>
+<link rel="icon" href="${up}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${up}style.css">
 </head><body class="${bodyClass}">
 <header class="site"><a class="brand" href="${up}">${SITE}</a>
@@ -167,6 +168,7 @@ for (const r of recipes) write(`recipes/${r.slug}/index.html`, recipePage(r));
 write('index.html', indexPage(recipes));
 write('tips/index.html', tipsPage(JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'tips.json'), 'utf8'))));
 fs.copyFileSync(path.join(ROOT, 'site', 'style.css'), path.join(OUT, 'style.css'));
+fs.copyFileSync(path.join(ROOT, 'site', 'favicon.svg'), path.join(OUT, 'favicon.svg'));
 write('robots.txt', 'User-agent: *\nDisallow: /\n');
 const media = path.join(ROOT, 'media');
 if (fs.existsSync(media)) fs.cpSync(media, path.join(OUT, 'media'), { recursive: true });
