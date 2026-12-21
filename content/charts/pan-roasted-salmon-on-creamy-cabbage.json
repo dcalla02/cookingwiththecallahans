@@ -1,0 +1,78 @@
+{
+  "rows": 11,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    0
+  ],
+  "steps": [
+    {
+      "text": "blanch 30 sec, drain",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "sauté 3 min",
+      "from": 1,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "check bones, trim",
+      "from": 10,
+      "to": 10,
+      "col": 1
+    },
+    {
+      "text": "add cabbage, cook 3 min",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "cook 2 min per side, season",
+      "from": 10,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "add, cook until evaporated",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "add, reduce by half",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "stir in, boil, season; keep warm",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    },
+    {
+      "text": "stir in herbs",
+      "from": 0,
+      "to": 9,
+      "col": 6
+    },
+    {
+      "text": "plate, salmon on top, garnish",
+      "from": 0,
+      "to": 10,
+      "col": 7
+    }
+  ]
+}

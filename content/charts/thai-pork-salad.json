@@ -1,0 +1,77 @@
+{
+  "rows": 22,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    0,
+    21
+  ],
+  "steps": [
+    {
+      "text": "combine, set aside",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "coat skillet, sprinkle in",
+      "from": 8,
+      "to": 11,
+      "col": 1
+    },
+    {
+      "text": "add, cook until done",
+      "from": 8,
+      "to": 12,
+      "col": 2
+    },
+    {
+      "text": "add to dressing, coat",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "add, stir",
+      "from": 0,
+      "to": 19,
+      "col": 4
+    },
+    {
+      "text": "cook, rinse, cool",
+      "from": 20,
+      "to": 20,
+      "col": 1
+    },
+    {
+      "text": "blend in",
+      "from": 0,
+      "to": 20,
+      "col": 5
+    },
+    {
+      "text": "chill 1–2 hr, garnish",
+      "from": 0,
+      "to": 21,
+      "col": 6
+    }
+  ]
+}

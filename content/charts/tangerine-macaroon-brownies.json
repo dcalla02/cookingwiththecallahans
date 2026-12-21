@@ -1,0 +1,57 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Grease pan"
+  ],
+  "rows": 6,
+  "steps": [
+    {
+      "text": "prepare, spread in pan",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "bake 350°F 10 min",
+      "from": 0,
+      "to": 0,
+      "col": 2
+    },
+    {
+      "text": "beat to soft peaks",
+      "from": 1,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add gradually, beat stiff",
+      "from": 1,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "fold in",
+      "from": 1,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "spoon 16 mounds on top",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "bake 10–15 min more",
+      "from": 0,
+      "to": 5,
+      "col": 5
+    },
+    {
+      "text": "cool, cut bars",
+      "from": 0,
+      "to": 5,
+      "col": 6
+    }
+  ]
+}

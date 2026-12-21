@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Butter a shallow pan"
+  ],
+  "rows": 5,
+  "steps": [
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "cook slowly 15 min",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "remove, add, beat creamy",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "pour into pan, cool, cut",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "simmer 2 hrs, refrigerate",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "mix in",
+      "from": 2,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "layer, end mozzarella + sauce",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "cover with foil, refrigerate",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "heat and serve",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

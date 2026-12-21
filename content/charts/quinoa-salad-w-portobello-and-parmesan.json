@@ -1,0 +1,35 @@
+{
+  "rows": 12,
+  "steps": [
+    {
+      "text": "cook 10-12 min",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sauté med-high",
+      "from": 2,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "sauté until caramelized, deglaze",
+      "from": 4,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "combine in bowl",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add, combine; serve warm or cold",
+      "from": 0,
+      "to": 11,
+      "col": 3
+    }
+  ]
+}

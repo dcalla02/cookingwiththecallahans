@@ -1,0 +1,51 @@
+{
+  "before": [
+    "Preheat oven to 375°F",
+    "Grease a cookie sheet"
+  ],
+  "rows": 8,
+  "steps": [
+    {
+      "text": "cream",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "beat",
+      "from": 3,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "sift",
+      "from": 5,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add, beat well",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add egg, then milk",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "add, beat well",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "drop by spoon, bake 375°F 15 min",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "combine, boil, simmer 10–12 min",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "blend",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "stir in",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "cover, chill 4+ hrs",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "garnish sour cream & chives",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    }
+  ]
+}

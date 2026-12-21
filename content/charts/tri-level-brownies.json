@@ -1,0 +1,77 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 13,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    7
+  ],
+  "steps": [
+    {
+      "text": "combine, stir in",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "pat in pan, bake 5 min",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "spread on top",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "bake 18–20 min, cool",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    },
+    {
+      "text": "heat until melted",
+      "from": 7,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "stir in",
+      "from": 7,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "stir in to spread",
+      "from": 7,
+      "to": 11,
+      "col": 3
+    },
+    {
+      "text": "frost, cut bars",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    },
+    {
+      "text": "garnish",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    }
+  ]
+}

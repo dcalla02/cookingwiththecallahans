@@ -1,0 +1,45 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Line baking sheet with parchment"
+  ],
+  "rows": 12,
+  "steps": [
+    {
+      "text": "measure into mixer bowl",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "melt, cool",
+      "from": 8,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "mix lightly with fork",
+      "from": 8,
+      "to": 11,
+      "col": 2
+    },
+    {
+      "text": "add wet to dry, combine",
+      "from": 0,
+      "to": 11,
+      "col": 3
+    },
+    {
+      "text": "scoop, flatten slightly",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "bake 350°F 10–13 min",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    }
+  ]
+}

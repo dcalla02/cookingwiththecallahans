@@ -1,0 +1,33 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Butter a baking dish"
+  ],
+  "rows": 2,
+  "steps": [
+    {
+      "text": "beat until foamy",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "chop fine",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "mix well",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "bake 350°F 30 min",
+      "from": 0,
+      "to": 1,
+      "col": 3
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rows": 4,
+  "order": [
+    1,
+    2,
+    0,
+    3
+  ],
+  "steps": [
+    {
+      "text": "prepare, nutmeg in with flour",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "drain on paper towels",
+      "from": 2,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix in before kneading",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "shape 1\" balls, flatten to ½\"",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "bake 325°F ~20 min, cool",
+      "from": 0,
+      "to": 3,
+      "col": 4
+    }
+  ]
+}

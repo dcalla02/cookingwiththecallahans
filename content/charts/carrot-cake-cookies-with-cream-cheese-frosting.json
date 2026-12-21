@@ -1,0 +1,51 @@
+{
+  "before": [
+    "Heat oven to 375°F",
+    "Line two baking sheets with parchment"
+  ],
+  "rows": 11,
+  "steps": [
+    {
+      "text": "cream until fluffy",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, mix",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, mix",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "add slowly",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "fold in",
+      "from": 0,
+      "to": 9,
+      "col": 5
+    },
+    {
+      "text": "scoop, bake 9–10 min, cool",
+      "from": 0,
+      "to": 9,
+      "col": 6
+    },
+    {
+      "text": "sandwich with",
+      "from": 0,
+      "to": 10,
+      "col": 7
+    }
+  ]
+}

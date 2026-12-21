@@ -1,0 +1,33 @@
+{
+  "before": [
+    "Preheat oven to 400°F",
+    "Grease one 9x13 or two 8x8 dishes"
+  ],
+  "rows": 12,
+  "steps": [
+    {
+      "text": "combine, spread in pan",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "stir until grains coated",
+      "from": 7,
+      "to": 10,
+      "col": 1
+    },
+    {
+      "text": "spread over squash, cover with foil, bake 20–25 min",
+      "from": 0,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "uncover, sprinkle on, bake 4–5 min",
+      "from": 0,
+      "to": 11,
+      "col": 3
+    }
+  ]
+}

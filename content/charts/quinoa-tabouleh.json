@@ -1,0 +1,23 @@
+{
+  "rows": 10,
+  "steps": [
+    {
+      "text": "cook 10-12 min",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "add, stir well, adjust",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    }
+  ]
+}

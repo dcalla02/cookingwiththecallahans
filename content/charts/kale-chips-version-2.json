@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Preheat oven to 375-400°F"
+  ],
+  "rows": 3,
+  "steps": [
+    {
+      "text": "tear, drizzle, toss",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sprinkle",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "bake 5 min",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "turn, bake 2-3 min",
+      "from": 0,
+      "to": 2,
+      "col": 4
+    }
+  ]
+}

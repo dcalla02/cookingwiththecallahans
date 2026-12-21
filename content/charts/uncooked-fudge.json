@@ -1,0 +1,47 @@
+{
+  "rows": 5,
+  "steps": [
+    {
+      "text": "beat",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "stir in 1 cup",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "stir in rest",
+      "from": 0,
+      "to": 2,
+      "col": 4
+    },
+    {
+      "text": "melt in double boiler",
+      "from": 3,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 4,
+      "col": 5
+    },
+    {
+      "text": "spread, cut",
+      "from": 0,
+      "to": 4,
+      "col": 6
+    }
+  ]
+}

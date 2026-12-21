@@ -1,0 +1,35 @@
+{
+  "rows": 10,
+  "steps": [
+    {
+      "text": "sauté",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "add, cook low until tender",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "mash or purée",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "sprinkle on top",
+      "from": 0,
+      "to": 9,
+      "col": 5
+    }
+  ]
+}

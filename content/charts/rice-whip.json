@@ -1,0 +1,29 @@
+{
+  "rows": 4,
+  "steps": [
+    {
+      "text": "whip stiff, add sugar",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "mix carefully",
+      "from": 2,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "add cream, mix well",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "serve very cold",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    }
+  ]
+}

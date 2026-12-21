@@ -1,0 +1,85 @@
+{
+  "before": [
+    "Preheat oven to 375°F"
+  ],
+  "rows": 15,
+  "order": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "steps": [
+    {
+      "text": "simmer 45 min, cool",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sauté until clear",
+      "from": 3,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "blanch, drain, mince",
+      "from": 6,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "press into sprayed pan",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add, cook 1 min",
+      "from": 3,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add, cook",
+      "from": 3,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "off heat, stir in",
+      "from": 3,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "add, mix well",
+      "from": 3,
+      "to": 13,
+      "col": 5
+    },
+    {
+      "text": "scrape into crust, sprinkle",
+      "from": 0,
+      "to": 14,
+      "col": 6
+    },
+    {
+      "text": "bake 375°F 35-40 min",
+      "from": 0,
+      "to": 14,
+      "col": 7
+    }
+  ]
+}

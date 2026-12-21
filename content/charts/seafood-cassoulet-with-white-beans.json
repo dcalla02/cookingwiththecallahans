@@ -1,0 +1,81 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 17,
+  "order": [
+    0,
+    1,
+    3,
+    4,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "steps": [
+    {
+      "text": "cut chunks / slice rings",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "sauté in half the oil ~3 min, set aside",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "sauté in remaining oil 3–5 min",
+      "from": 4,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "pour in, evaporate",
+      "from": 4,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "stir in, cook 5 min",
+      "from": 4,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "stir in, boil",
+      "from": 4,
+      "to": 14,
+      "col": 5
+    },
+    {
+      "text": "off heat, stir in; pour into casserole",
+      "from": 4,
+      "to": 15,
+      "col": 6
+    },
+    {
+      "text": "top with seafood, foil, bake 10–15 min",
+      "from": 0,
+      "to": 15,
+      "col": 7
+    },
+    {
+      "text": "sprinkle, serve",
+      "from": 0,
+      "to": 16,
+      "col": 8
+    }
+  ]
+}

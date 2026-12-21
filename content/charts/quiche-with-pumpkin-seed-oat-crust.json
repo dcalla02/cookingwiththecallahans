@@ -1,0 +1,62 @@
+{
+  "before": [
+    "Preheat oven to 400°F"
+  ],
+  "rows": 16,
+  "steps": [
+    {
+      "text": "process until finely ground",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "toss to coat",
+      "from": 8,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "whisk smooth",
+      "from": 11,
+      "to": 15,
+      "col": 1
+    },
+    {
+      "text": "pulse in butter",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "pulse into a ball",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "press into pie plate, crimp",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "prick, weight, bake 10-12 min, cool",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "layer cheese, vegetables, cheese",
+      "from": 0,
+      "to": 10,
+      "col": 6
+    },
+    {
+      "text": "pour in custard, bake 325°F ~45 min",
+      "from": 0,
+      "to": 15,
+      "col": 7
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "before": [
+    "Preheat oven to 375°F"
+  ],
+  "rows": 11,
+  "steps": [
+    {
+      "text": "stir, press into 10\" springform",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "beat smooth",
+      "from": 4,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "beat in one at a time, then espresso",
+      "from": 4,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "pour onto crust, bake 35 min",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "cool, chill overnight",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "beat to stiff peaks",
+      "from": 8,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "top with cream, sift over",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "rows": 12,
+  "steps": [
+    {
+      "text": "brown meats; take out",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "brown onion",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add rice, soak up oil",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "meat back in, add",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "add just before cooked",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rows": 6,
+  "steps": [
+    {
+      "text": "prepare, mix in",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "knead, pat 10x6\" on sheet",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "brush",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "sprinkle, bake as directed",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "cut 3x1\" sticks warm, cool",
+      "from": 0,
+      "to": 4,
+      "col": 5
+    },
+    {
+      "text": "drizzle",
+      "from": 0,
+      "to": 5,
+      "col": 6
+    }
+  ]
+}

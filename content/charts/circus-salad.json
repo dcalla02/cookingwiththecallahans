@@ -1,0 +1,41 @@
+{
+  "rows": 4,
+  "order": [
+    0,
+    1,
+    3,
+    2
+  ],
+  "steps": [
+    {
+      "text": "peel, cut small",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "chop fine",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "fill lettuce cups",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "add around plate & on top",
+      "from": 0,
+      "to": 3,
+      "col": 4
+    }
+  ]
+}

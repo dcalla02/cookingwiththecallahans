@@ -1,0 +1,50 @@
+{
+  "before": [
+    "Spray a 6–8\" round tin or cast iron pan"
+  ],
+  "rows": 11,
+  "steps": [
+    {
+      "text": "combine in pan",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, stir gently",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "dot on top in small pieces",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "melt",
+      "from": 7,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 7,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "spoon topping over, cover loosely with foil",
+      "from": 0,
+      "to": 10,
+      "col": 4
+    },
+    {
+      "text": "bake 375°F 45 min, until bubbly",
+      "from": 0,
+      "to": 10,
+      "col": 5
+    }
+  ]
+}

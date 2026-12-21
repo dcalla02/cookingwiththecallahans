@@ -1,0 +1,26 @@
+{
+  "before": [
+    "Preheat oven to 425°F"
+  ],
+  "rows": 11,
+  "steps": [
+    {
+      "text": "combine dry",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "add rest (optional fruit)",
+      "from": 0,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "bake 15-17 min",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "before": [
+    "Preheat oven to 360°F"
+  ],
+  "rows": 9,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    4,
+    5,
+    8
+  ],
+  "steps": [
+    {
+      "text": "stuff, season",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "roast 360°F 2–2½ hr, baste with ½ port",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "slice; add to pan juices, reduce",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "pour over, add, keep warm",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    }
+  ]
+}

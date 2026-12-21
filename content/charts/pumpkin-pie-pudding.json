@@ -1,0 +1,74 @@
+{
+  "before": [
+    "Line a baking sheet with foil"
+  ],
+  "rows": 13,
+  "steps": [
+    {
+      "text": "combine (6 T sugar)",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "whisk",
+      "from": 2,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 4,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "coat foil",
+      "from": 9,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "cook with 2 T sugar ~3 min",
+      "from": 10,
+      "to": 11,
+      "col": 1
+    },
+    {
+      "text": "beat to stiff peaks",
+      "from": 12,
+      "to": 12,
+      "col": 1
+    },
+    {
+      "text": "add gradually, boil 1 min",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "cool on sheet, chop",
+      "from": 9,
+      "to": 11,
+      "col": 2
+    },
+    {
+      "text": "add pumpkin mix, heat 3 min (no boil)",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "divide into bowls, cover, chill",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "top each serving",
+      "from": 0,
+      "to": 12,
+      "col": 5
+    }
+  ]
+}

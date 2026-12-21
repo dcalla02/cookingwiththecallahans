@@ -1,0 +1,23 @@
+{
+  "rows": 5,
+  "steps": [
+    {
+      "text": "heat, stir until melted",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "layer half slices, s&p, half mix; repeat",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "bake 400°F 1 hour",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    }
+  ]
+}

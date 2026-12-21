@@ -1,0 +1,35 @@
+{
+  "rows": 12,
+  "steps": [
+    {
+      "text": "cook in boiling water 5 min, drain",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, cook low 3-4 min",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add with 2 cups water; boil, simmer 20 min",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "blend in thirds",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "reheat, add",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    }
+  ]
+}

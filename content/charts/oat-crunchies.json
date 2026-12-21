@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Grease an oven tray"
+  ],
+  "rows": 6,
+  "steps": [
+    {
+      "text": "melt in saucepan",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "mix in until combined",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "roll into balls, flatten on tray",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "bake 180°C 10 min, cool on rack",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "before": [
+    "Preheat oven to 200°F"
+  ],
+  "rows": 18,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    0
+  ],
+  "steps": [
+    {
+      "text": "cook 6–7 min until tender",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "add, boil, cover, cook 10–15 min",
+      "from": 0,
+      "to": 11,
+      "col": 2
+    },
+    {
+      "text": "add; keep warm in oven",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "spray, sprinkle on",
+      "from": 13,
+      "to": 16,
+      "col": 1
+    },
+    {
+      "text": "cook 2–5 min per side",
+      "from": 13,
+      "to": 16,
+      "col": 2
+    },
+    {
+      "text": "cook per package",
+      "from": 17,
+      "to": 17,
+      "col": 1
+    },
+    {
+      "text": "rice on platter, top with fish & veg",
+      "from": 0,
+      "to": 17,
+      "col": 4
+    }
+  ]
+}

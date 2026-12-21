@@ -1,0 +1,47 @@
+{
+  "rows": 14,
+  "steps": [
+    {
+      "text": "brown, spoon off fat",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, simmer 1/2 hour",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "cook 15-20 min, drain, rinse",
+      "from": 6,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 7,
+      "to": 12,
+      "col": 1
+    },
+    {
+      "text": "layer twice",
+      "from": 0,
+      "to": 13,
+      "col": 3
+    },
+    {
+      "text": "bake 375°F 30 min",
+      "from": 0,
+      "to": 13,
+      "col": 4
+    },
+    {
+      "text": "stand 10 min",
+      "from": 0,
+      "to": 13,
+      "col": 5
+    }
+  ]
+}

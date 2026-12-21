@@ -1,0 +1,29 @@
+{
+  "rows": 10,
+  "steps": [
+    {
+      "text": "soak in a little water 15+ min",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "combine in bowl",
+      "from": 1,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "add softened arame",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "dress with",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    }
+  ]
+}

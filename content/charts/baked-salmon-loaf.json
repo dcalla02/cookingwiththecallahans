@@ -1,0 +1,44 @@
+{
+  "before": [
+    "Grease a bread pan"
+  ],
+  "rows": 6,
+  "steps": [
+    {
+      "text": "heat in double boiler until creamy",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "remove bones",
+      "from": 3,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "beat",
+      "from": 4,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "mix well",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "bake 350°F 1 hour",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "serve hot or cold",
+      "from": 0,
+      "to": 5,
+      "col": 4
+    }
+  ]
+}

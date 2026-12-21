@@ -1,0 +1,35 @@
+{
+  "rows": 4,
+  "order": [
+    0,
+    3,
+    1,
+    2
+  ],
+  "steps": [
+    {
+      "text": "add salt",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "cut in until crumbly",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add a bit at a time, mix by hand",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "roll out, put in pie plate",
+      "from": 0,
+      "to": 3,
+      "col": 4
+    }
+  ]
+}

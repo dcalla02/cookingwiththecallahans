@@ -1,0 +1,41 @@
+{
+  "rows": 17,
+  "steps": [
+    {
+      "text": "cook, drain",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "cook 6-7 min",
+      "from": 1,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "add, simmer 4-5 min",
+      "from": 1,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "stir in, 3-4 min",
+      "from": 1,
+      "to": 15,
+      "col": 3
+    },
+    {
+      "text": "stir in",
+      "from": 1,
+      "to": 16,
+      "col": 4
+    },
+    {
+      "text": "stir into pasta",
+      "from": 0,
+      "to": 16,
+      "col": 5
+    }
+  ]
+}

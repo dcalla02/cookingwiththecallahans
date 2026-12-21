@@ -1,0 +1,50 @@
+{
+  "rows": 7,
+  "order": [
+    0,
+    1,
+    2,
+    5,
+    3,
+    4,
+    6
+  ],
+  "steps": [
+    {
+      "text": "mix in saucepan",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "heat, stir to thick paste",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "cool, refrigerate",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "combine",
+      "from": 3,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "heat, stir, don't boil",
+      "from": 3,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add honey",
+      "from": 3,
+      "to": 6,
+      "col": 3
+    }
+  ]
+}

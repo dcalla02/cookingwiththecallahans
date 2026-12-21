@@ -1,0 +1,23 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "pulse until incorporated",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add, pulse until mostly smooth",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "serve as dip, spread or sauce",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    }
+  ]
+}

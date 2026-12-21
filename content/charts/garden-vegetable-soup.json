@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Spray a large saucepan, heat"
+  ],
+  "rows": 11,
+  "steps": [
+    {
+      "text": "sauté low 5 min",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, bring to boil",
+      "from": 0,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "simmer covered 15 min",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "stir in, heat 3-4 min",
+      "from": 0,
+      "to": 10,
+      "col": 4
+    }
+  ]
+}

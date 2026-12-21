@@ -1,0 +1,44 @@
+{
+  "before": [
+    "Preheat oven to 425°F"
+  ],
+  "rows": 17,
+  "steps": [
+    {
+      "text": "toss on sheet pan, roast 40 min",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "boil 7-9 min, drain",
+      "from": 8,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 9,
+      "to": 12,
+      "col": 1
+    },
+    {
+      "text": "add roasted vegetables & juices",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "pour on dressing, cool to room temp",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "add, check seasoning, serve",
+      "from": 0,
+      "to": 16,
+      "col": 4
+    }
+  ]
+}

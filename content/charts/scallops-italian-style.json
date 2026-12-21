@@ -1,0 +1,59 @@
+{
+  "rows": 16,
+  "steps": [
+    {
+      "text": "cook per package",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "coat skillet; cook medium until soft, 5–6 min",
+      "from": 1,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "add, break up",
+      "from": 1,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "stir in",
+      "from": 1,
+      "to": 11,
+      "col": 3
+    },
+    {
+      "text": "add, cover, boil; simmer 4 min",
+      "from": 1,
+      "to": 12,
+      "col": 4
+    },
+    {
+      "text": "mix",
+      "from": 13,
+      "to": 14,
+      "col": 1
+    },
+    {
+      "text": "boil, add, stir until thick; 1 min",
+      "from": 1,
+      "to": 14,
+      "col": 5
+    },
+    {
+      "text": "stir in, cover 3 min",
+      "from": 1,
+      "to": 15,
+      "col": 6
+    },
+    {
+      "text": "serve over rice",
+      "from": 0,
+      "to": 15,
+      "col": 7
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "before": [
+    "Preheat oven to 375°F"
+  ],
+  "rows": 9,
+  "order": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    0,
+    1,
+    2,
+    3
+  ],
+  "steps": [
+    {
+      "text": "beat",
+      "from": 0,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "add one at a time",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "melt 2 cups",
+      "from": 5,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "beat in melted",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "combine",
+      "from": 6,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "beat in gradually; add rest of morsels",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "drop, bake 8–9 min",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    },
+    {
+      "text": "cool 2 min, rack",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    }
+  ]
+}

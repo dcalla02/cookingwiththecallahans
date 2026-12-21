@@ -1,0 +1,51 @@
+{
+  "before": [
+    "Preheat oven to 350°F, racks in upper & lower thirds",
+    "Line 2 baking sheets with parchment"
+  ],
+  "rows": 16,
+  "steps": [
+    {
+      "text": "whisk",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "beat until fluffy, 3 min",
+      "from": 7,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "add on low, blend",
+      "from": 7,
+      "to": 13,
+      "col": 2
+    },
+    {
+      "text": "add flour mixture",
+      "from": 0,
+      "to": 13,
+      "col": 3
+    },
+    {
+      "text": "mix in",
+      "from": 0,
+      "to": 14,
+      "col": 4
+    },
+    {
+      "text": "scoop, roll in sugar",
+      "from": 0,
+      "to": 15,
+      "col": 5
+    },
+    {
+      "text": "bake 10–12 min",
+      "from": 0,
+      "to": 15,
+      "col": 6
+    }
+  ]
+}

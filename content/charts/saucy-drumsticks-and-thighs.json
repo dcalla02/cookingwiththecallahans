@@ -1,0 +1,29 @@
+{
+  "rows": 9,
+  "steps": [
+    {
+      "text": "place in slow cooker",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 2,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "pour over chicken",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "cook high 1 hr, then low 4-5 hrs",
+      "from": 0,
+      "to": 8,
+      "col": 3
+    }
+  ]
+}

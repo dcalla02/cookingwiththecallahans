@@ -1,0 +1,72 @@
+{
+  "rows": 17,
+  "order": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    1,
+    0,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "steps": [
+    {
+      "text": "heat oil, sauté onion until translucent",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "soak in salted water 30 min, rinse, dry",
+      "from": 11,
+      "to": 11,
+      "col": 1
+    },
+    {
+      "text": "sauté in oil until brown, set aside",
+      "from": 11,
+      "to": 11,
+      "col": 2
+    },
+    {
+      "text": "add meat, spices, bay leaves; sauté, season",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "add tomatoes & eggplant, simmer 15 min",
+      "from": 0,
+      "to": 12,
+      "col": 4
+    },
+    {
+      "text": "add wine, simmer uncovered ~2 hr",
+      "from": 0,
+      "to": 13,
+      "col": 5
+    },
+    {
+      "text": "add, simmer 12 min",
+      "from": 0,
+      "to": 16,
+      "col": 6
+    },
+    {
+      "text": "serve over rice or noodles",
+      "from": 0,
+      "to": 16,
+      "col": 7
+    }
+  ]
+}

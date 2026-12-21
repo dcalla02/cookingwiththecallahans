@@ -1,0 +1,41 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "stir",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "whisk in (1 tsp liqueur), chill 2 hr",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "boil, cook 3 min",
+      "from": 6,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "stir in 1 tsp liqueur, cool",
+      "from": 6,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "cook in buttered pan, 1 min per side",
+      "from": 0,
+      "to": 5,
+      "col": 3
+    },
+    {
+      "text": "fill, fold in quarters, serve",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

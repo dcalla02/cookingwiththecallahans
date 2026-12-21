@@ -1,0 +1,52 @@
+{
+  "rows": 15,
+  "order": [
+    2,
+    3,
+    4,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    5,
+    6,
+    7,
+    8,
+    0,
+    1
+  ],
+  "steps": [
+    {
+      "text": "sprinkle",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "squeeze lime",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "grill",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "mash",
+      "from": 3,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "serve in tortillas",
+      "from": 0,
+      "to": 14,
+      "col": 4
+    }
+  ]
+}

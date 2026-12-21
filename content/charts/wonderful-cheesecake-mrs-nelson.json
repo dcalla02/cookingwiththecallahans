@@ -1,0 +1,29 @@
+{
+  "rows": 7,
+  "steps": [
+    {
+      "text": "press into 10-inch springform",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "beat together",
+      "from": 1,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "pour onto shell",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "bake 450°F 5 min, then 350°F 55 min",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    }
+  ]
+}

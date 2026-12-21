@@ -1,0 +1,47 @@
+{
+  "rows": 20,
+  "steps": [
+    {
+      "text": "flour beef, brown in oil",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, cook 10 min",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "add spices, stir 1 min",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "add, stir",
+      "from": 0,
+      "to": 14,
+      "col": 4
+    },
+    {
+      "text": "add, simmer 5 min",
+      "from": 0,
+      "to": 17,
+      "col": 5
+    },
+    {
+      "text": "bake covered 350°F 60+ min",
+      "from": 0,
+      "to": 17,
+      "col": 6
+    },
+    {
+      "text": "add, stir, serve",
+      "from": 0,
+      "to": 19,
+      "col": 7
+    }
+  ]
+}

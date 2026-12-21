@@ -1,0 +1,55 @@
+{
+  "before": [
+    "Preheat oven to 400°F"
+  ],
+  "rows": 9,
+  "order": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    1,
+    2,
+    3,
+    0
+  ],
+  "steps": [
+    {
+      "text": "pat dry, toss",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "shred thin; press zucchini dry",
+      "from": 5,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "bake 30-40 min until crispy",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "toss with basil",
+      "from": 5,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "toss with ~1/2 cup sauce",
+      "from": 5,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "add chickpeas, serve",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    }
+  ]
+}

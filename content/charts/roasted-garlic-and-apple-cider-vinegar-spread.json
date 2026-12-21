@@ -1,0 +1,40 @@
+{
+  "rows": 9,
+  "order": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    1,
+    4,
+    7,
+    8
+  ],
+  "steps": [
+    {
+      "text": "peel, slice thin",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "heat low 5-6 min",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "off heat, stir in, cool",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "add to tahini & rest, stir",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    }
+  ]
+}

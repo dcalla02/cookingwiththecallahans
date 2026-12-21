@@ -1,0 +1,64 @@
+{
+  "rows": 9,
+  "order": [
+    0,
+    7,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "steps": [
+    {
+      "text": "scald",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 2,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "beat well",
+      "from": 7,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add milk gradually; cook low until thick",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "cool slightly, add butter",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "stir in eggs",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "pour into crust, bake 425°F 20 min (lower after 10)",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    },
+    {
+      "text": "cool, sprinkle cinnamon sugar",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    }
+  ]
+}

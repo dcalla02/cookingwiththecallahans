@@ -1,0 +1,29 @@
+{
+  "rows": 4,
+  "steps": [
+    {
+      "text": "peel, core, cut in chunks",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "put in pot, cover, simmer 15 min",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "uncover, cook 5–10 min, stirring",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "remove cinnamon stick, mash",
+      "from": 0,
+      "to": 3,
+      "col": 4
+    }
+  ]
+}

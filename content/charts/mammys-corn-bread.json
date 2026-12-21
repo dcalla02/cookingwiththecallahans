@@ -1,0 +1,38 @@
+{
+  "before": [
+    "Grease a shallow pan"
+  ],
+  "rows": 7,
+  "steps": [
+    {
+      "text": "cream",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add beaten egg, milk",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "sift",
+      "from": 4,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "add, beat well",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "bake 350°F 45 min",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    }
+  ]
+}

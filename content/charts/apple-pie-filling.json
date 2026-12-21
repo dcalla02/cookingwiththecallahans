@@ -1,0 +1,29 @@
+{
+  "rows": 7,
+  "steps": [
+    {
+      "text": "mix together",
+      "from": 0,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "melt",
+      "from": 6,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "add, mix well",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "put in pie shell or greased dish",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    }
+  ]
+}

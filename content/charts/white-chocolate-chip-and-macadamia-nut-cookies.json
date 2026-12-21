@@ -1,0 +1,54 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Line 2 sheets with parchment"
+  ],
+  "rows": 13,
+  "order": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    0,
+    1,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12
+  ],
+  "steps": [
+    {
+      "text": "beat just to combine",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, blend",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "mix",
+      "from": 5,
+      "to": 9,
+      "col": 1
+    },
+    {
+      "text": "add, combine",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "drop, bake 12–15 min",
+      "from": 0,
+      "to": 12,
+      "col": 4
+    }
+  ]
+}

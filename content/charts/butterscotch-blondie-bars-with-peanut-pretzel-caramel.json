@@ -1,0 +1,93 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Line pan with parchment, 1\" overhang"
+  ],
+  "rows": 13,
+  "steps": [
+    {
+      "text": "whisk",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "brown 7–8 min",
+      "from": 3,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "beat to wet sand",
+      "from": 3,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "beat until fluffy",
+      "from": 3,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "add dry, beat smooth, spread in pan",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "bake 20–25 min, cool",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    },
+    {
+      "text": "toast 350°F 5–7 min",
+      "from": 7,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "boil with ½ C water to deep amber",
+      "from": 8,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "add, boil 1 min",
+      "from": 8,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "stir in",
+      "from": 8,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "whisk in",
+      "from": 8,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "stir in",
+      "from": 7,
+      "to": 12,
+      "col": 5
+    },
+    {
+      "text": "pour over blondie, chill 30 min",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    },
+    {
+      "text": "cut into 40 bars",
+      "from": 0,
+      "to": 12,
+      "col": 7
+    }
+  ]
+}

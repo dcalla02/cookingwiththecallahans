@@ -1,0 +1,62 @@
+{
+  "before": [
+    "Heat oven to 375°F",
+    "Line muffin cups with paper liners"
+  ],
+  "rows": 9,
+  "order": [
+    3,
+    4,
+    5,
+    0,
+    1,
+    2,
+    6,
+    7,
+    8
+  ],
+  "steps": [
+    {
+      "text": "beat 1 C sugar until fluffy",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "combine",
+      "from": 3,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "add one at a time",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "add dry alternately with milk & vanilla",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "crush ½ C in, fold in rest",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "spoon into cups, sprinkle 1 T sugar, bake 30 min",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    },
+    {
+      "text": "cool in pan 5 min",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    }
+  ]
+}

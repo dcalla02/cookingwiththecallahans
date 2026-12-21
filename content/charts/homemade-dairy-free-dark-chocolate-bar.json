@@ -1,0 +1,38 @@
+{
+  "before": [
+    "Line a cookie sheet with parchment"
+  ],
+  "rows": 5,
+  "steps": [
+    {
+      "text": "melt slowly",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "stir in",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "pour into rectangle",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "sprinkle on top",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "freeze 20 min, break",
+      "from": 0,
+      "to": 4,
+      "col": 5
+    }
+  ]
+}

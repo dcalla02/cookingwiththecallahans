@@ -44,10 +44,23 @@ function page({ title, body, depth = 0, bodyClass = '' }) {
 <link rel="icon" href="${up}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="${up}style.css">
 </head><body class="${bodyClass}">
-<header class="site"><a class="brand" href="${up}">${SITE}</a>
+<header class="site"><a class="brand" href="${up}"><img src="${up}favicon.svg" alt="" width="34" height="34">${SITE}</a>
 <nav><a href="${up}">Recipes</a><a href="${up}tips/">Tips</a></nav></header>
 <main>${body}</main>
 <footer class="site">Made with love (and the occasional smoke alarm).</footer>
+<button id="to-top" type="button" aria-label="Back to top" hidden>&#8593; Top</button>
+<script>
+(() => {
+  const btn = document.getElementById('to-top');
+  const onScroll = () => { btn.hidden = window.scrollY < 400; };
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  btn.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    const q = document.getElementById('q');   // home page: jump straight back into the search box
+    if (q) setTimeout(() => { q.focus({ preventScroll: true }); q.select(); }, 400);
+  });
+})();
+</script>
 </body></html>`;
 }
 
@@ -91,6 +104,7 @@ function recipePage(r) {
   const cats = (r.categories || []).map(c => `<a class="chip" href="../../#${slug(c)}">${esc(c)}</a>`).join('');
   const body = `
 <article class="recipe">
+  <p class="back"><a id="back" href="../../">&larr; Back to recipes</a></p>
   <p class="crumbs">${cats}</p>
   <h1>${esc(r.title)}</h1>
   ${r.photo ? `<img class="photo" src="../../${esc(r.photo.replace(/^\//, ''))}" alt="">` : ''}
@@ -103,7 +117,13 @@ function recipePage(r) {
   ${r.source ? `<p class="source">Source: ${inline(r.source)}</p>` : ''}
   ${chartHtml(r)}
 </article>`.replace(/<ul><\/ul>/g, '');
-  return page({ title: r.title, body, depth: 2 });
+  const backScript = `<script>
+document.getElementById('back').addEventListener('click', e => {
+  // came here from our own recipe list (maybe a search)? go back to exactly that view
+  try { if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) { e.preventDefault(); history.back(); } } catch (_) {}
+});
+</script>`;
+  return page({ title: r.title, body: body + backScript, depth: 2 });
 }
 
 function indexPage(recipes) {
@@ -124,7 +144,7 @@ ${items.map(r => `<li data-search="${esc((r.title + ' ' + r.ingredients).toLower
 ${sections}
 <script>
 const q = document.getElementById('q');
-q.addEventListener('input', () => {
+function applySearch() {
   const terms = q.value.toLowerCase().split(/\\s+/).filter(Boolean);
   let any = false;
   document.querySelectorAll('.category').forEach(sec => {
@@ -136,7 +156,20 @@ q.addEventListener('input', () => {
     sec.hidden = !shown; if (shown) any = true;
   });
   document.getElementById('none').hidden = any;
+}
+// keep the search in the address (?q=chicken) so Back from a recipe returns to the same results
+q.addEventListener('input', () => {
+  const url = new URL(location.href);
+  if (q.value.trim()) url.searchParams.set('q', q.value); else url.searchParams.delete('q');
+  history.replaceState(null, '', url);
+  applySearch();
 });
+function restoreSearch() {
+  const fromUrl = new URLSearchParams(location.search).get('q') || '';
+  if (fromUrl || q.value) { q.value = fromUrl || q.value; applySearch(); }
+}
+restoreSearch();
+window.addEventListener('pageshow', restoreSearch);  // also when the browser restores the page from cache
 </script>`;
   return page({ title: '', body, bodyClass: 'home' });
 }

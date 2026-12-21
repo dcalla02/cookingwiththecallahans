@@ -1,0 +1,39 @@
+{
+  "rows": 8,
+  "order": [
+    1,
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "text": "heat",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, cover, simmer 10 min",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "blend",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "serve hot or cold",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

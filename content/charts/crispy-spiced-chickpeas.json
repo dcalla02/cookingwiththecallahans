@@ -1,0 +1,26 @@
+{
+  "before": [
+    "Preheat oven to 450°F"
+  ],
+  "rows": 7,
+  "steps": [
+    {
+      "text": "toss to coat",
+      "from": 0,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "season, spread on sheet",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "roast 25–30 min, stir halfway",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "before": [
+    "Preheat oven to 375°F",
+    "Grease a 9x13 dish"
+  ],
+  "rows": 13,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    12,
+    7,
+    8,
+    9,
+    10
+  ],
+  "steps": [
+    {
+      "text": "mix (½ cup cheese), bake 30 min",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "toss",
+      "from": 7,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "sauté until golden",
+      "from": 9,
+      "to": 12,
+      "col": 1
+    },
+    {
+      "text": "stir in chicken, bake 30 min",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "top with peppers & rest of cheese, bake 5–10 min",
+      "from": 0,
+      "to": 12,
+      "col": 3
+    }
+  ]
+}

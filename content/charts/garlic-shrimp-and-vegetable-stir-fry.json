@@ -1,0 +1,71 @@
+{
+  "rows": 16,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    0
+  ],
+  "steps": [
+    {
+      "text": "coat skillet, stir in",
+      "from": 0,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "cook med-high 2 min",
+      "from": 0,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "simmer 4-5 min",
+      "from": 0,
+      "to": 10,
+      "col": 3
+    },
+    {
+      "text": "stir together",
+      "from": 11,
+      "to": 12,
+      "col": 3
+    },
+    {
+      "text": "add, cook 1-2 min",
+      "from": 0,
+      "to": 12,
+      "col": 4
+    },
+    {
+      "text": "stir in",
+      "from": 0,
+      "to": 14,
+      "col": 5
+    },
+    {
+      "text": "cook rice",
+      "from": 15,
+      "to": 15,
+      "col": 1
+    },
+    {
+      "text": "serve over rice",
+      "from": 0,
+      "to": 15,
+      "col": 6
+    }
+  ]
+}

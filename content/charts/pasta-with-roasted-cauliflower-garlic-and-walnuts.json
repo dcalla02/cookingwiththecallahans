@@ -1,0 +1,63 @@
+{
+  "before": [
+    "Heat oven to 500°F with baking sheet on middle rack"
+  ],
+  "rows": 11,
+  "order": [
+    0,
+    1,
+    6,
+    7,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+  ],
+  "steps": [
+    {
+      "text": "foil packet, roast ~40 min",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "cut wedges, toss with 2 T oil",
+      "from": 4,
+      "to": 6,
+      "col": 1
+    },
+    {
+      "text": "cook al dente; save 1 cup water",
+      "from": 7,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "mash; add flakes, lemon, 1/4 cup oil",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "roast 20-25 min, chop",
+      "from": 4,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "toss with 1/4 cup water, 1/2 cup cheese",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "serve topped with cheese, nuts",
+      "from": 0,
+      "to": 10,
+      "col": 4
+    }
+  ]
+}

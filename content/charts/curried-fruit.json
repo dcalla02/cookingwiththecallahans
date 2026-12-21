@@ -1,0 +1,26 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 4,
+  "steps": [
+    {
+      "text": "drain well",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "melt",
+      "from": 1,
+      "to": 3,
+      "col": 1
+    },
+    {
+      "text": "bake 350°F 1 hr",
+      "from": 0,
+      "to": 3,
+      "col": 2
+    }
+  ]
+}

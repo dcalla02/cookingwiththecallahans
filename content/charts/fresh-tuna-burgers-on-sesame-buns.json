@@ -1,0 +1,47 @@
+{
+  "rows": 10,
+  "steps": [
+    {
+      "text": "combine, mix well",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "process, still chunky",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "chill 20 min",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "form 4 patties",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "brown both sides, medium",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    },
+    {
+      "text": "bake 350°F 5-10 min",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    },
+    {
+      "text": "serve on buns",
+      "from": 0,
+      "to": 9,
+      "col": 7
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "before": [
+    "Preheat oven to 375°F (after chilling)"
+  ],
+  "rows": 9,
+  "steps": [
+    {
+      "text": "beat 30 sec",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add half the flour & rest, beat",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    },
+    {
+      "text": "beat in remaining flour, chill 1 hr",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "shape 1-inch balls",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "combine",
+      "from": 7,
+      "to": 8,
+      "col": 1
+    },
+    {
+      "text": "roll in",
+      "from": 0,
+      "to": 8,
+      "col": 5
+    },
+    {
+      "text": "bake 375°F 10–11 min",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    },
+    {
+      "text": "cool on rack",
+      "from": 0,
+      "to": 8,
+      "col": 7
+    }
+  ]
+}

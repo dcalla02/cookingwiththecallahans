@@ -1,0 +1,35 @@
+{
+  "rows": 10,
+  "steps": [
+    {
+      "text": "sauté 3-5 min",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, cook 3-5 min",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add; boil, simmer 25+ min",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "mash or purée",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "stir in, season",
+      "from": 0,
+      "to": 9,
+      "col": 5
+    }
+  ]
+}

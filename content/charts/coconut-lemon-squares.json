@@ -1,0 +1,44 @@
+{
+  "before": [
+    "Preheat oven to 350°F"
+  ],
+  "rows": 10,
+  "steps": [
+    {
+      "text": "pat into 9x9 pan, bake 15 min",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "beat until foamy",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, beat 3 min",
+      "from": 1,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "stir in",
+      "from": 1,
+      "to": 8,
+      "col": 3
+    },
+    {
+      "text": "pour on crust, bake 20–25 min",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    },
+    {
+      "text": "cool, sift on top, cut bars",
+      "from": 0,
+      "to": 9,
+      "col": 5
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Grease & flour three 9-inch pans"
+  ],
+  "rows": 13,
+  "order": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    1,
+    8,
+    9,
+    10,
+    11,
+    6,
+    7,
+    12
+  ],
+  "steps": [
+    {
+      "text": "sift",
+      "from": 0,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "mix",
+      "from": 5,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add gradually",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "add, blend",
+      "from": 0,
+      "to": 11,
+      "col": 3
+    },
+    {
+      "text": "bake 350°F 45 min",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "cool, remove from pans",
+      "from": 0,
+      "to": 11,
+      "col": 5
+    },
+    {
+      "text": "frost layers & top",
+      "from": 0,
+      "to": 12,
+      "col": 6
+    }
+  ]
+}

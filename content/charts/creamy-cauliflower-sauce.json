@@ -1,0 +1,44 @@
+{
+  "rows": 7,
+  "order": [
+    0,
+    1,
+    3,
+    2,
+    4,
+    5,
+    6
+  ],
+  "steps": [
+    {
+      "text": "sauté on low until soft",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "bring to boil",
+      "from": 2,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add, cook covered 7–10 min",
+      "from": 2,
+      "to": 3,
+      "col": 2
+    },
+    {
+      "text": "blend until very smooth",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "serve hot",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "rows": 8,
+  "steps": [
+    {
+      "text": "veggies in pot",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "meat on top",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "add liquid",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "cook low 10-12 hrs or high 5-6 hrs",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

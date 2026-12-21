@@ -1,0 +1,29 @@
+{
+  "rows": 2,
+  "steps": [
+    {
+      "text": "melt over simmering water ~5 min, cool slightly",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "beat until slightly thick",
+      "from": 1,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "add, beat to peaks",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "refrigerate 2+ hr",
+      "from": 0,
+      "to": 1,
+      "col": 3
+    }
+  ]
+}

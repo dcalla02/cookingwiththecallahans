@@ -1,0 +1,38 @@
+{
+  "before": [
+    "Grease muffin tins"
+  ],
+  "rows": 8,
+  "steps": [
+    {
+      "text": "sift",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "beat",
+      "from": 4,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "beat well, bake 375°F 20 min",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    }
+  ]
+}

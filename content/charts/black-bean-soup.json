@@ -1,0 +1,41 @@
+{
+  "rows": 14,
+  "steps": [
+    {
+      "text": "soak 4+ hrs, drain, rinse",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "sauté until tender, ~10 min",
+      "from": 1,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "add, boil, simmer 1–2 hr",
+      "from": 0,
+      "to": 8,
+      "col": 2
+    },
+    {
+      "text": "add (optional)",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    },
+    {
+      "text": "add, cook 10 min on low",
+      "from": 0,
+      "to": 11,
+      "col": 4
+    },
+    {
+      "text": "adjust; serve, top",
+      "from": 0,
+      "to": 13,
+      "col": 5
+    }
+  ]
+}

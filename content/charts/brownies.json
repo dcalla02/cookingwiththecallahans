@@ -1,0 +1,72 @@
+{
+  "before": [
+    "Spray a 9x13 or two 8\" square pans with olive oil"
+  ],
+  "rows": 8,
+  "order": [
+    1,
+    2,
+    3,
+    4,
+    0,
+    5,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "text": "process until very smooth",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "melt",
+      "from": 4,
+      "to": 4,
+      "col": 1
+    },
+    {
+      "text": "add, process",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "add, process smooth",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "pour in pan, bake 350°F 35–45 min",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "cool",
+      "from": 0,
+      "to": 4,
+      "col": 5
+    },
+    {
+      "text": "melt",
+      "from": 5,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "stir in until glossy",
+      "from": 5,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "spread glaze on, cut",
+      "from": 0,
+      "to": 7,
+      "col": 6
+    }
+  ]
+}

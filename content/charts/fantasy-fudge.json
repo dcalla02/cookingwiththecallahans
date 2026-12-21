@@ -1,0 +1,38 @@
+{
+  "before": [
+    "Grease a 13x9 pan"
+  ],
+  "rows": 7,
+  "steps": [
+    {
+      "text": "combine in heavy saucepan",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "boil 5 min, stirring",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "off heat, stir in until melted",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "add, stir until blended",
+      "from": 0,
+      "to": 6,
+      "col": 4
+    },
+    {
+      "text": "pour into pan, cool",
+      "from": 0,
+      "to": 6,
+      "col": 5
+    }
+  ]
+}

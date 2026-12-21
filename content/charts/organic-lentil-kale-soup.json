@@ -1,0 +1,29 @@
+{
+  "rows": 12,
+  "steps": [
+    {
+      "text": "wash, sort, drain",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "combine, boil, simmer ~45 min",
+      "from": 0,
+      "to": 10,
+      "col": 2
+    },
+    {
+      "text": "devein, slice thin",
+      "from": 11,
+      "to": 11,
+      "col": 2
+    },
+    {
+      "text": "add kale, cook 5 min, serve",
+      "from": 0,
+      "to": 11,
+      "col": 3
+    }
+  ]
+}

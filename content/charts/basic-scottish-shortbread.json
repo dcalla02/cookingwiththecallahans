@@ -1,0 +1,29 @@
+{
+  "rows": 3,
+  "steps": [
+    {
+      "text": "stir together",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "cut in to fine crumbs, knead smooth",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "pat into 8\" circle, scallop, prick, cut 12–16 wedges",
+      "from": 0,
+      "to": 2,
+      "col": 3
+    },
+    {
+      "text": "bake 325°F 25–30 min, re-cut, cool",
+      "from": 0,
+      "to": 2,
+      "col": 4
+    }
+  ]
+}

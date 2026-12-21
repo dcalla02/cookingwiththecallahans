@@ -1,0 +1,54 @@
+{
+  "before": [
+    "Grease 2 14-inch pizza pans, sprinkle with cornmeal"
+  ],
+  "rows": 8,
+  "order": [
+    3,
+    4,
+    0,
+    1,
+    2,
+    5,
+    6,
+    7
+  ],
+  "steps": [
+    {
+      "text": "dissolve",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "mix to soft dough",
+      "from": 0,
+      "to": 4,
+      "col": 2
+    },
+    {
+      "text": "knead 10 min; rise 2-3 hrs",
+      "from": 0,
+      "to": 4,
+      "col": 3
+    },
+    {
+      "text": "punch down, place in pans",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    },
+    {
+      "text": "top",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "bake 400°F ~30 min",
+      "from": 0,
+      "to": 7,
+      "col": 6
+    }
+  ]
+}

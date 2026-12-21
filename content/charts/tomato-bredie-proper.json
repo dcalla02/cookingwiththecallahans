@@ -1,0 +1,46 @@
+{
+  "rows": 9,
+  "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "steps": [
+    {
+      "text": "dust, brown, set aside",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "brown",
+      "from": 2,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "return meat, add, ½ cup water",
+      "from": 0,
+      "to": 7,
+      "col": 2
+    },
+    {
+      "text": "cover, very low 1½–2 hr",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "add, cook 45 min–1 hr",
+      "from": 0,
+      "to": 8,
+      "col": 4
+    }
+  ]
+}

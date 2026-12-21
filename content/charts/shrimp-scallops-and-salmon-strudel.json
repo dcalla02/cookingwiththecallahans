@@ -1,0 +1,50 @@
+{
+  "before": [
+    "Preheat oven to 400°F"
+  ],
+  "rows": 9,
+  "steps": [
+    {
+      "text": "beat until creamy",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "stir in, chill 1 hr",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "roll in misted phyllo, 2 strudels",
+      "from": 0,
+      "to": 7,
+      "col": 3
+    },
+    {
+      "text": "bake 7–10 min until golden",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "cool 20 min, chill 2 hr",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "cut, reheat 5 min",
+      "from": 0,
+      "to": 7,
+      "col": 6
+    },
+    {
+      "text": "garnish",
+      "from": 0,
+      "to": 8,
+      "col": 7
+    }
+  ]
+}

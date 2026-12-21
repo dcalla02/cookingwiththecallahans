@@ -1,0 +1,32 @@
+{
+  "before": [
+    "Boil 1/4-1/2 inch water in saute pan"
+  ],
+  "rows": 3,
+  "steps": [
+    {
+      "text": "add, sprinkle",
+      "from": 0,
+      "to": 1,
+      "col": 1
+    },
+    {
+      "text": "toss quickly",
+      "from": 0,
+      "to": 1,
+      "col": 2
+    },
+    {
+      "text": "pour off water",
+      "from": 0,
+      "to": 1,
+      "col": 3
+    },
+    {
+      "text": "drizzle, serve",
+      "from": 0,
+      "to": 2,
+      "col": 4
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "rows": 10,
+  "order": [
+    4,
+    3,
+    9,
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8
+  ],
+  "steps": [
+    {
+      "text": "sauté",
+      "from": 0,
+      "to": 2,
+      "col": 1
+    },
+    {
+      "text": "add",
+      "from": 0,
+      "to": 9,
+      "col": 2
+    },
+    {
+      "text": "simmer 1+ hr",
+      "from": 0,
+      "to": 9,
+      "col": 3
+    }
+  ]
+}

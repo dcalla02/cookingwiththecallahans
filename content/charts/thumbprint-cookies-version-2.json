@@ -1,0 +1,51 @@
+{
+  "before": [
+    "Preheat oven to 350°F",
+    "Grease cookie sheet"
+  ],
+  "rows": 9,
+  "steps": [
+    {
+      "text": "beat; reserve 3 T",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, beat",
+      "from": 0,
+      "to": 5,
+      "col": 2
+    },
+    {
+      "text": "stir in",
+      "from": 0,
+      "to": 6,
+      "col": 3
+    },
+    {
+      "text": "shape balls, dip in egg, roll in nuts",
+      "from": 0,
+      "to": 7,
+      "col": 4
+    },
+    {
+      "text": "indent, bake 20 min",
+      "from": 0,
+      "to": 7,
+      "col": 5
+    },
+    {
+      "text": "fill",
+      "from": 0,
+      "to": 8,
+      "col": 6
+    },
+    {
+      "text": "cool",
+      "from": 0,
+      "to": 8,
+      "col": 7
+    }
+  ]
+}

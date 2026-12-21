@@ -1,0 +1,29 @@
+{
+  "rows": 5,
+  "steps": [
+    {
+      "text": "boil",
+      "from": 0,
+      "to": 0,
+      "col": 1
+    },
+    {
+      "text": "add, simmer 10 min",
+      "from": 0,
+      "to": 2,
+      "col": 2
+    },
+    {
+      "text": "stir in, strain",
+      "from": 0,
+      "to": 3,
+      "col": 3
+    },
+    {
+      "text": "add honey",
+      "from": 0,
+      "to": 4,
+      "col": 4
+    }
+  ]
+}

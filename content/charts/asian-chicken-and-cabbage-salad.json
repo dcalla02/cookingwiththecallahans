@@ -1,0 +1,17 @@
+{
+  "rows": 13,
+  "steps": [
+    {
+      "text": "whisk; season with salt",
+      "from": 0,
+      "to": 7,
+      "col": 1
+    },
+    {
+      "text": "add, toss to coat",
+      "from": 0,
+      "to": 12,
+      "col": 2
+    }
+  ]
+}

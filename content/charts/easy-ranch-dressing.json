@@ -1,0 +1,26 @@
+{
+  "rows": 7,
+  "order": [
+    0,
+    3,
+    1,
+    2,
+    5,
+    6,
+    4
+  ],
+  "steps": [
+    {
+      "text": "blend until smooth",
+      "from": 0,
+      "to": 5,
+      "col": 1
+    },
+    {
+      "text": "add very slowly to emulsify",
+      "from": 0,
+      "to": 6,
+      "col": 2
+    }
+  ]
+}
