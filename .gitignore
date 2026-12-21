@@ -8,3 +8,5 @@ _summary.txt
 _flagged*.txt
 # build output
 _site/
+_photos/
+_photo_recipes/
